@@ -11,6 +11,7 @@
   <a href="https://drive.google.com/file/d/1q8nAUcX96KDHb_Yh9PqC4na8RRJ0GV_z/view?usp=drive_link"><img src="https://img.shields.io/badge/CV_(PDF)-1B365D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV PDF"/></a>
   <a href="https://www.credly.com/users/blancadeuna"><img src="https://img.shields.io/badge/Credly_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="https://www.psiqfly.com/"><img src="https://img.shields.io/badge/PsiqFly-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PsiqFly"/></a>
+  <a href="https://ioc.82.70.94.32.sslip.io/"><img src="https://img.shields.io/badge/IOC_Tracker-005A9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IOC Tracker"/></a>
 </p>
 
 ---
@@ -23,6 +24,14 @@ Apasionada por el código limpio (*Clean Code*), la integración continua, el de
 ---
 
 ## 🚀 Proyectos destacados
+
+### 📊 [IOC Tracker](https://github.com/Blancadum/ioc-tracker) — Expediente Académico, Worker 24/7 & Extensión Chrome ([Web en vivo](https://ioc.82.70.94.32.sslip.io/))
+> Aplicación web PWA, extensión de Chrome (Manifest V3) y worker multiusuario 24/7 para el alumnado del Institut Obert de Catalunya (IOC), conectada directamente con la API REST oficial de Moodle.
+- **Home con Pizarra IA:** Resume automáticamente boletines y mensajes de foros (compatible con Gemini / OpenAI con API Key propia o resumen local) con enlaces directos al mensaje original.
+- **Seguimiento Académico Completo:** Notas directas (`EAC`, `EAF`, tareas) con *feedback* del profesorado, medias provisionales `RA/AC`, cálculo global/ponderado del ciclo y agenda To-Do con fechas de cierre.
+- **Bots Bidireccionales en Telegram:** Servicio en **Node.js + SQLite** (tokens cifrados con **AES-256-GCM**) que separa alertas de notas y tablones/urgentes con webhooks interactivos (`/notas`, `/media`, `/forzar`, `/avisos`, `/todo`, `/resumen`).
+- **Despliegue & Testing:** Web + Worker en **Docker + Caddy**, extensión Side Panel para Chrome Web Store y suite de tests con **Vitest**.
+- **Stack:** `TypeScript` • `Vite` • `Node.js` • `SQLite` • `Docker` • `Telegram Bot API` • `Chrome Extension MV3`
 
 ### 🧠 [MiCampus](https://github.com/Blancadum/Micampus) — Hub Educativo & Tutor IA Local (Hermes)
 > Plataforma web modular para centralizar formaciones técnicas simultáneas (DAW, bootcamps de IA y SEPE), rompiendo el estudio en silos mediante un núcleo transversal (Second Brain) que segmenta en competencias todos los contenidos comunes de cada materia. 
@@ -199,4 +208,3 @@ Apasionada por el código limpio (*Clean Code*), la integración continua, el de
 <p align="center">
   <em>«El código más potente es el que comprende las necesidades humanas que hay detrás de la pantalla.»</em>
 </p>
-

@@ -8,10 +8,11 @@
 <p align="left">
   <a href="https://linkedin.com/in/blancadeuna"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://docs.google.com/document/d/1G0Rb6__ahn42j6BckkFq-OpY_ET4JyEOgouNBg9q5Oc/edit?usp=drive_link"><img src="https://img.shields.io/badge/CV_ATS_(Google_Docs)-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="CV Google Docs"/></a>
-  <a href="https://drive.google.com/file/d/1q8nAUcX96KDHb_Yh9PqC4na8RRJ0GV_z/view?usp=drive_link"><img src="https://img.shields.io/badge/CV_(PDF)-1B365D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV PDF"/></a>
+  <a href="https://drive.google.com/file/d/1q8nAUcX96KDHb_Yh9PqC4na8RRJ0GV_z/view?style=drive_link"><img src="https://img.shields.io/badge/CV_(PDF)-1B365D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV PDF"/></a>
   <a href="https://www.credly.com/users/blancadeuna"><img src="https://img.shields.io/badge/Credly_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
   <a href="https://www.psiqfly.com/"><img src="https://img.shields.io/badge/PsiqFly-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PsiqFly"/></a>
   <a href="https://ioc.82.70.94.32.sslip.io/"><img src="https://img.shields.io/badge/IOC_Tracker-005A9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IOC Tracker"/></a>
+  <a href="https://82.70.94.32.sslip.io/"><img src="https://img.shields.io/badge/MiCampus-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MiCampus"/></a>
 </p>
 
 ---
@@ -25,20 +26,20 @@ Apasionada por el código limpio (*Clean Code*), la integración continua, el de
 
 ## 🚀 Proyectos destacados
 
-### 📊 [IOC Tracker](https://github.com/Blancadum/ioc-tracker) — Expediente Académico, Worker 24/7 & Extensión Chrome ([Web en vivo](https://ioc.82.70.94.32.sslip.io/))
-> Aplicación web PWA, extensión de Chrome (Manifest V3) y worker multiusuario 24/7 para el alumnado del Institut Obert de Catalunya (IOC), conectada directamente con la API REST oficial de Moodle.
-- **Home con Pizarra IA:** Resume automáticamente boletines y mensajes de foros (compatible con Gemini / OpenAI con API Key propia o resumen local) con enlaces directos al mensaje original.
-- **Seguimiento Académico Completo:** Notas directas (`EAC`, `EAF`, tareas) con *feedback* del profesorado, medias provisionales `RA/AC`, cálculo global/ponderado del ciclo y agenda To-Do con fechas de cierre.
+### 📊 [IOC Tracker](https://ioc.82.70.94.32.sslip.io/) — Expediente Académico, Worker 24/7 & Extensión Chrome *(Web en vivo · Repo privado)*
+> Aplicación web PWA, extensión de Chrome (Manifest V3) y worker multiusuario 24/7 para el alumnado del Institut Obert de Catalunya (IOC), conectada directamente con la API REST oficial de Moodle. Disponible en **Català, Español e English**.
+- **Home con Pizarra IA & UX cuidada:** Resume automáticamente boletines y mensajes de foros (Gemini / OpenAI con API Key propia o resumen local), modo diurno/nocturno con persistencia por dispositivo y cuenta, y alertas visuales de nuevas notas y avisos.
+- **Seguimiento Académico Completo:** Notas directas (`EAC`, `EAF`, tareas) con *feedback* del profesorado, medias provisionales `RA/AC`, cálculo global/ponderado del ciclo, informes en **PDF**, copias locales y agenda To-Do exportable a calendario (`.ics`).
 - **Bots Bidireccionales en Telegram:** Servicio en **Node.js + SQLite** (tokens cifrados con **AES-256-GCM**) que separa alertas de notas y tablones/urgentes con webhooks interactivos (`/notas`, `/media`, `/forzar`, `/avisos`, `/todo`, `/resumen`).
-- **Despliegue & Testing:** Web + Worker en **Docker + Caddy**, extensión Side Panel para Chrome Web Store y suite de tests con **Vitest**.
-- **Stack:** `TypeScript` • `Vite` • `Node.js` • `SQLite` • `Docker` • `Telegram Bot API` • `Chrome Extension MV3`
+- **Calidad & CI/CD:** Despliegue continuo en **Oracle Cloud (Docker + Caddy + GitHub Actions)**, **56 tests unitarios** con Vitest (**96,9 %** de cobertura en dominio/servicios/UI), **0 vulnerabilidades** en `npm audit` y **SonarQube Quality Gate Passed (A/A/A/A)**.
+- **Stack:** `TypeScript` • `Vite` • `Node.js` • `SQLite` • `Docker` • `Vitest` • `SonarQube` • `Telegram Bot API` • `Chrome Extension MV3`
 
-### 🧠 [MiCampus](https://github.com/Blancadum/Micampus) — Hub Educativo & Tutor IA Local (Hermes)
-> Plataforma web modular para centralizar formaciones técnicas simultáneas (DAW, bootcamps de IA y SEPE), rompiendo el estudio en silos mediante un núcleo transversal (Second Brain) que segmenta en competencias todos los contenidos comunes de cada materia. 
+### 🧠 [MiCampus](https://82.70.94.32.sslip.io/) — Hub Educativo & Tutor IA Local (Hermes) *(Web en vivo · Repo privado)*
+> Plataforma web modular para centralizar formaciones técnicas simultáneas (DAW, bootcamps de IA y SEPE), rompiendo el estudio en silos mediante un núcleo transversal (*Second Brain*) que organiza apuntes, glosarios, quizzes y competencias.
 - **Módulo transversal "Brain":** Agrupación y tracking 360° del aprendizaje por competencias transversales, mitigando la sobrecarga de información.
 - **IA Local (Proyecto Hermes):** Asistente conversacional privado ejecutado en local mediante **Ollama** (Llama 3.1 / Qwen 2.5), con 0 coste de API y total privacidad.
-- **Omnicanalidad:** Integración con **Telegram Bot API**, sincronización de deadlines con el calendario nativo de macOS y visor interactivo de apuntes en Markdown.
-- **Stack:** `React` • `Vite` • `Node.js` • `Ollama` • `Telegram Bot API` • `Tailwind CSS`
+- **Omnicanalidad & Calidad:** Integración con **Telegram Bot API**, visor interactivo de apuntes en Markdown, quizzes de repaso, cobertura con **JaCoCo** y **SonarQube Quality Gate Passed**.
+- **Stack:** `Java` • `Spring Boot` • `React` • `Vite` • `Ollama` • `Telegram Bot API` • `SonarQube` • `Tailwind CSS`
 
 ### 🩺 [PsiQFly®](https://www.psiqfly.com/) — Salud Mental & Mitigación de Sesgos
 > Progressive Web App (PWA) de entrenamiento clínico y simulación interactiva orientada a mitigar sesgos diagnósticos en psicología.
@@ -86,11 +87,12 @@ Apasionada por el código limpio (*Clean Code*), la integración continua, el de
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Copilot"/>
 </p>
 
-#### Bases de Datos & DevOps
+#### Bases de Datos, Calidad & DevOps
 <p align="left">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
